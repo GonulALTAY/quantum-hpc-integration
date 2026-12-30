@@ -4,7 +4,6 @@
 
 An applied independent academic resource bridging quantum algorithms and high-performance classical computing. The work explores how quantum circuit workloads interact with preparation, data movement, scheduling, numerical simulation, finite-shot optimization and fault recovery.
 
-**Repository maintainer:** Dr. Gönül Altay ([GitHub](https://github.com/GonulALTAY)). Review the educational material before public or classroom use.
 
 ## Curriculum
 
