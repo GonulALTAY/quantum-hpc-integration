@@ -1,0 +1,50 @@
+[
+  {
+    "qubits": 12,
+    "layers": 9,
+    "seed": 20261230,
+    "revision": "teaching-v1"
+  },
+  {
+    "qubits": 12,
+    "layers": 9,
+    "seed": 20261231,
+    "revision": "teaching-v1"
+  },
+  {
+    "qubits": 12,
+    "layers": 9,
+    "seed": 20261232,
+    "revision": "teaching-v1"
+  },
+  {
+    "qubits": 12,
+    "layers": 9,
+    "seed": 20261233,
+    "revision": "teaching-v1"
+  },
+  {
+    "qubits": 12,
+    "layers": 9,
+    "seed": 20261234,
+    "revision": "teaching-v1"
+  },
+  {
+    "qubits": 12,
+    "layers": 9,
+    "seed": 20261235,
+    "revision": "teaching-v1"
+  },
+  {
+    "qubits": 12,
+    "layers": 9,
+    "seed": 20261236,
+    "revision": "teaching-v1"
+  },
+  {
+    "qubits": 12,
+    "layers": 9,
+    "seed": 20261237,
+    "revision": "teaching-v1"
+  }
+]

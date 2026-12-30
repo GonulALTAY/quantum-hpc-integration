@@ -1,0 +1,39 @@
+test_config_change_identity (test_models.Resilience.test_config_change_identity) ... ok
+test_cpu_parallel_matches_serial (test_models.Resilience.test_cpu_parallel_matches_serial) ... ok
+test_local_cpu_normalization (test_models.Resilience.test_local_cpu_normalization) ... ok
+test_no_checkpoint_when_failure (test_models.Resilience.test_no_checkpoint_when_failure) ... ok
+test_order_independent_identity (test_models.Resilience.test_order_independent_identity) ... ok
+test_resume (test_models.Resilience.test_resume) ... ok
+test_roundtrip (test_models.Resilience.test_roundtrip) ... ok
+test_tamper_detected (test_models.Resilience.test_tamper_detected) ... ok
+test_batch_hold (test_models.Scheduling.test_batch_hold) ... ok
+test_budget (test_models.Scheduling.test_budget) ... ok
+test_dependencies (test_models.Scheduling.test_dependencies) ... ok
+test_duplicate_reject (test_models.Scheduling.test_duplicate_reject) ... ok
+test_feedback_amortization (test_models.Scheduling.test_feedback_amortization) ... ok
+test_feedback_dependency (test_models.Scheduling.test_feedback_dependency) ... ok
+test_invalid_model (test_models.Scheduling.test_invalid_model) ... ok
+test_invalid_work (test_models.Scheduling.test_invalid_work) ... ok
+test_memory (test_models.Scheduling.test_memory) ... ok
+test_qpu_serial (test_models.Scheduling.test_qpu_serial) ... ok
+test_requests (test_models.Scheduling.test_requests) ... ok
+test_resource_invariance (test_models.Scheduling.test_resource_invariance) ... ok
+test_utilization_bounds (test_models.Scheduling.test_utilization_bounds) ... ok
+test_worker_exclusion (test_models.Scheduling.test_worker_exclusion) ... ok
+test_alloc_total (test_models.Variational.test_alloc_total) ... ok
+test_alloc_variance (test_models.Variational.test_alloc_variance) ... ok
+test_ground (test_models.Variational.test_ground) ... ok
+test_guarded_minimum (test_models.Variational.test_guarded_minimum) ... ok
+test_invalid_alloc (test_models.Variational.test_invalid_alloc) ... ok
+test_matrix_and_formula (test_models.Variational.test_matrix_and_formula) ... ok
+test_measured_mean_consistent (test_models.Variational.test_measured_mean_consistent) ... ok
+test_pilot_budget_error (test_models.Variational.test_pilot_budget_error) ... ok
+test_seed_reproducibility (test_models.Variational.test_seed_reproducibility) ... ok
+test_shift_exact (test_models.Variational.test_shift_exact) ... ok
+test_shot_budgets (test_models.Variational.test_shot_budgets) ... ok
+test_train_budget_and_diagnostics (test_models.Variational.test_train_budget_and_diagnostics) ... ok
+
+----------------------------------------------------------------------
+Ran 34 tests in 0.096s
+
+OK

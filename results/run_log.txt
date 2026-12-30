@@ -1,0 +1,17 @@
+{
+  "backend": "local CPU NumPy; synthetic scheduler; ideal shot sampling; no QPU or Slurm execution",
+  "seed": 20261230,
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "matplotlib": "3.10.8",
+  "logical_cpus_reported": 9,
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "hardware_runs": 0,
+  "local_cpu_observations": 6,
+  "scheduling_conditions": 54,
+  "feedback_conditions": 24,
+  "estimate_replicates": 2400,
+  "optimization_rows": 1500,
+  "ground_energy": -1.0816653826391969
+}
+[{'event': 'injected_failure', 'completed': 3}, {'event': 'resumed', 'reused': 3, 'computed': 9, 'matches': True}]

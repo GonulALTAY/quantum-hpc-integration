@@ -1,0 +1,5 @@
+PASS 01-architecture.ipynb: 5 cells
+PASS 02-scheduling.ipynb: 5 cells
+PASS 03-variational.ipynb: 5 cells
+PASS 04-orchestration.ipynb: 5 cells
+PASS 20 Python cells; no Jupyter UI validation

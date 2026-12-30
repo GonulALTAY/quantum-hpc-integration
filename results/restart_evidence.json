@@ -1,0 +1,12 @@
+[
+  {
+    "event": "injected_failure",
+    "completed": 3
+  },
+  {
+    "event": "resumed",
+    "reused": 3,
+    "computed": 9,
+    "matches": true
+  }
+]
